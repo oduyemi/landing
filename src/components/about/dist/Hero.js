@@ -52,7 +52,7 @@ exports.AboutHero = function () {
                     React.createElement("a", { href: "mailto:hello@oduyemi.dev", className: "group inline-flex items-center gap-3 rounded-full bg-neutral-950 px-6 py-3.5 text-sm font-medium text-white transition-all duration-300 hover:bg-neutral-700 hover:shadow-lg hover:shadow-neutral-950/10" },
                         "Let's talk",
                         React.createElement(lucide_react_1.ArrowUpRight, { size: 16, className: "transition-transform duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5" })),
-                    React.createElement(link_1["default"], { href: "#career-journey", className: "group inline-flex items-center gap-2 text-sm font-medium text-neutral-600 transition-colors hover:text-neutral-950" },
+                    React.createElement(link_1["default"], { href: "https://www.oduyemi.dev/about#career-journey", target: "_blank", className: "group inline-flex items-center gap-2 text-sm font-medium text-neutral-600 transition-colors hover:text-neutral-950" },
                         "More about me",
                         React.createElement(lucide_react_1.ArrowDown, { size: 15, className: "transition-transform duration-300 group-hover:translate-y-1" }))),
                 React.createElement("div", { className: "mt-4 border-t border-neutral-200 pt-5" },
